@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: accounts-service
+
+management:
+  health:
+    db:
+      enabled: false
+
+## disable in production environment
+springdoc:
+  swagger-ui:
+    enabled: true
+  api-docs:
+    enabled: true
